@@ -457,7 +457,11 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") cerrar(); })
 })();
 
 /* reproductor: las canciones se linkean de YouTube (id o link) */
-const TRACKS=[ /* {t:"artista - canción", id:"https://youtu.be/XXXXXXXXXXX"}, */ ];
+const TRACKS=[
+    {t:"Gloria Gaynor - I Will Survive", id:"6dYWe1c3OyU"},
+    {t:"Los Ángeles Azules - ¿Cómo te voy a olvidar?", id:"nxXvOEPsE0s"},
+    {t:"Mala Fama - La motito de Carlitos", id:"RkIJnQBUatg"}
+  ];
 (function(){
   const mp=$("#mp"), disp=$("#mpdisp"), lista=$("#mplist"), ico=$("#mpico");
   const idDe=u=>{ const m=String(u||"").match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})|^([\w-]{11})$/); return m? (m[1]||m[2]) : ""; };
