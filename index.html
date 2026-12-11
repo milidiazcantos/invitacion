@@ -368,7 +368,7 @@ const D = {
   fecha:  ["fecha.txt",  '<p class="big">viernes</p><p class="big">18 de diciembre</p>'],
   hora:   ["hora.txt",   '<p class="big">22 hs</p>'],
   lugar:  ["lugar.txt",  '<p class="big">La Enfermera</p><p class="small">Enfermera Clermont 621</p>'],
-  resumen: ["resumen.txt", '<ul class="resu"><li><b>cuándo</b>viernes 18 de diciembre, 22 hs</li><li><b>dónde</b>La Enfermera, Enfermera Clermont 621</li><li><b>traer</b>escabio, ganas de pasarla bien</li></ul><button class="btn3d" id="rcopy" type="button">Copiar resumen</button><p class="kmsg" id="rmsg" role="status"></p>'],
+  resumen: ["resumen.txt", '<ul class="resu"><li><b>cuándo</b>viernes 18 de diciembre, 22 hs</li><li><b>dónde</b>La Enfermera, Enfermera Clermont 621</li><li><b>traer</b>escabio, ganas de pasarla bien</li><li><b>importante</b>confirmá asistencia, porfi, así compro comida</li></ul><button class="btn3d" id="rcopy" type="button">Copiar resumen</button><p class="kmsg" id="rmsg" role="status"></p>'],
   traer:  ["traer.txt", '<p>traer:</p><ul><li>tus brebajes de preferencia</li><li>vasos</li><li>banquitos</li><li>ganas de cantarte unos temaikenes</li></ul>'],
   wish:   ["wishlist.txt", '<p>recibo presentes, acá unas ideas (sin presión boludas):</p><ul>' +
     '<li>Contame una anécdota nuestra que recuerdes con cariño</li>' +
@@ -379,7 +379,7 @@ const D = {
     '<li>Un esqueje de alguna planta que viva bien en agua, de las que tengas en tu casa</li>' +
     '<li>Flores: robale al cantero de tu vecina de la vuelta o cortá alguna de tu patio. Van a mi altarcito en casa</li>' +
     '<li>Cualquier cosa que se te ocurra va a estar bien. Tu simple presencia ya me es más que suficiente, gracias</li></ul><div class="flores"><i></i><i></i><i></i><i></i><i></i></div>'],
-  karaoke:["karaoke.exe · v8", '<p>¿qué querés cantar en el karaoke?</p><form id="kf" autocomplete="off" novalidate><label>tu nombre<input id="kn" name="k1x" autocomplete="off" autocorrect="off" enterkeyhint="next" maxlength="40" placeholder="firmá acá"></label><label>canción (y artista)<input id="kc" name="k2x" autocomplete="off" autocorrect="off" enterkeyhint="send" maxlength="90" placeholder="ej: Charly García - Demoliendo hoteles"></label><button class="btn3d" id="kb" type="button">Enviar</button><p class="kmsg" id="km" role="status"></p></form>'],
+  karaoke:["karaoke.exe", '<p>¿qué querés cantar en el karaoke?</p><form id="kf" autocomplete="off" novalidate><label>tu nombre<input id="kn" name="k1x" autocomplete="off" autocorrect="off" enterkeyhint="next" maxlength="40" placeholder="firmá acá"></label><label>canción (y artista)<input id="kc" name="k2x" autocomplete="off" autocorrect="off" enterkeyhint="send" maxlength="90" placeholder="ej: Charly García - Demoliendo hoteles"></label><button class="btn3d" id="kb" type="button">Enviar</button><p class="kmsg" id="km" role="status"></p></form>'],
   porque: ["por_que.txt", '<p>Para mí cumplir años es importante, porque me toca agradecer a la gente que le suma algo bueno a mis días.</p>' +
     '<p>Si estás leyendo esto, sos parte de ese grupo, y quiero que esta noche la pasemos lindo todos juntos.</p>' +
     '<p>Gracias por estar. Los quiero.</p>']
@@ -403,7 +403,7 @@ function enviarForm(n,s){
     setTimeout(()=>fin(false,'sin respuesta en 15s'),15000);
   });
 }
-const RESUMEN_TXT="Cumple de Mili\nViernes 18 de diciembre, 22 hs\nLa Enfermera, Enfermera Clermont 621\nTraer: escabio, ganas de pasarla bien\nInvitación: https://milidiazcantos.github.io/tasinvitao/";
+const RESUMEN_TXT="Cumple de Mili\nViernes 18 de diciembre, 22 hs\nLa Enfermera, Enfermera Clermont 621\nTraer: escabio, ganas de pasarla bien\nConfirmá asistencia, porfi, así compro comida\nInvitación: https://milidiazcantos.github.io/tasinvitao/";
 function initResumen(){
   const b=$("#rcopy"), m=$("#rmsg");
   b.addEventListener("click", async ()=>{
