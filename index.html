@@ -29,7 +29,7 @@ button{font:inherit;color:inherit}
 
 /* título suelto sobre el fondo */
 .titulo{position:absolute;left:104px;top:3%;z-index:6;margin:0;font-weight:400;color:#fff;line-height:.82;letter-spacing:.02em;
-  font-size:clamp(40px,12.2vw,60px);text-shadow:-2px -2px 0 #1c1f6b,2px -2px 0 #1c1f6b,-2px 2px 0 #1c1f6b,2px 2px 0 #1c1f6b,0 3px 0 #1c1f6b,5px 6px 0 rgba(10,10,60,.55);transform:rotate(-3deg);pointer-events:none}
+  font-size:clamp(46px,calc((100vw - 120px)/4.3),84px);text-shadow:-2px -2px 0 #1c1f6b,2px -2px 0 #1c1f6b,-2px 2px 0 #1c1f6b,2px 2px 0 #1c1f6b,0 3px 0 #1c1f6b,5px 6px 0 rgba(10,10,60,.55);transform:rotate(-3deg);pointer-events:none}
 .titulo small{display:block;font-size:.5em;margin-bottom:.14em;color:#fff;letter-spacing:.06em}
 
 /* ventanas */
@@ -478,7 +478,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") cerrar(); })
     const v=document.createElement("div"); v.className="vent"+(f.top?" top":""); v.dataset.n=f.n; v.style.width=w+"px";
     v.innerHTML='<div class="win"><div class="wbar"><span class="t">'+f.n+'</span><span class="wbtns"><button class="wb mn" aria-label="Minimizar">'+MN+'</button><button class="wb cl" aria-label="Cerrar">'+X+'</button></span></div><div class="wimg"><img alt="" src="'+f.s+'" style="aspect-ratio:'+f.ar+'"></div></div>';
     esc.appendChild(v);
-    const h=v.offsetHeight, x0=ancha()?W*.22:Math.min(W*.27,104), minY=ancha()?H*.3:H*.18;
+    const h=v.offsetHeight, x0=ancha()?W*.22:Math.min(W*.27,104), minY=ancha()?H*.3:H*.27;
     const otros=vivas.map(o=>({l:o.offsetLeft,t:o.offsetTop,w:o.offsetWidth,h:o.offsetHeight}));
     let mejor=null, mejorS=1e9;
     for(let q=0;q<14;q++){
