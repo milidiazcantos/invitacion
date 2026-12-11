@@ -363,7 +363,7 @@ const D = {
   fecha:  ["fecha.txt",  '<p class="big">viernes</p><p class="big">18 de diciembre</p>'],
   hora:   ["hora.txt",   '<p class="big">22 hs</p>'],
   lugar:  ["lugar.txt",  '<p class="big">La Enfermera</p><p class="small">Enfermera Clermont 621</p>'],
-  resumen: ["resumen.txt", '<ul class="resu"><li><b>cuándo</b>viernes 18 de diciembre, 22 hs</li><li><b>dónde</b>La Enfermera, Enfermera Clermont 621</li><li><b>traer</b>tus brebajes de preferencia (escabio), vasos, banquitos y ganas de cantarte unos temaikenes</li></ul><button class="btn3d" id="rcopy" type="button">Copiar resumen</button><p class="kmsg" id="rmsg" role="status"></p>'],
+  resumen: ["resumen.txt", '<ul class="resu"><li><b>cuándo</b>viernes 18 de diciembre, 22 hs</li><li><b>dónde</b>La Enfermera, Enfermera Clermont 621</li><li><b>traer</b>escabio, ganas de pasarla bien</li></ul><button class="btn3d" id="rcopy" type="button">Copiar resumen</button><p class="kmsg" id="rmsg" role="status"></p>'],
   traer:  ["traer.txt", '<p>traer:</p><ul><li>tus brebajes de preferencia</li><li>vasos</li><li>banquitos</li><li>ganas de cantarte unos temaikenes</li></ul>'],
   wish:   ["wishlist.txt", '<p>Solo unos ejemplos:</p><ul>' +
     '<li>Contame una anécdota nuestra que recuerdes con cariño</li>' +
@@ -398,7 +398,7 @@ function enviarForm(n,s){
     setTimeout(()=>fin(false,'sin respuesta en 15s'),15000);
   });
 }
-const RESUMEN_TXT="Cumple de Mili\nViernes 18 de diciembre, 22 hs\nLa Enfermera, Enfermera Clermont 621\nTraer: tus brebajes de preferencia (escabio), vasos, banquitos y ganas de cantarte unos temaikenes\nInvitación: https://milidiazcantos.github.io/invitacion/";
+const RESUMEN_TXT="Cumple de Mili\nViernes 18 de diciembre, 22 hs\nLa Enfermera, Enfermera Clermont 621\nTraer: escabio, ganas de pasarla bien\nInvitación: https://milidiazcantos.github.io/invitacion/";
 function initResumen(){
   const b=$("#rcopy"), m=$("#rmsg");
   b.addEventListener("click", async ()=>{
